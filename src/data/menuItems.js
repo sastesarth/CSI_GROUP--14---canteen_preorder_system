@@ -105,7 +105,7 @@ const menuItems = [
     description: 'Rumali roti wrap with spiced chicken tikka and onions',
     price: 60,
     category: 'Snacks',
-    image: '/chikenroll.jpg',
+    image: '/chikenroll.png',
     isVeg: false,
     prepTime: 10,
   },
